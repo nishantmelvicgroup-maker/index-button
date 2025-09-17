@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Index Agreement</title>
+    <script>
+        function goToGallery() {
+            var checkbox = document.getElementById('agreeCheckbox');
+            if (checkbox.checked) {
+                window.location.href = 'https://photos.melvicgroup.com.au/DOUBLE-STOREY-STANDARD-INCLUSION/PAGE-NO1-STANDARD-INCLUSION';
+            } else {
+                alert('Please tick the checkbox to confirm your agreement before proceeding.');
+            }
+        }
+    </script>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 50px; text-align: center;">
+
+    <h2>Please read the index carefully and confirm your agreement by ticking the checkbox below before proceeding to the gallery.</h2>
+
+    <div style="margin: 20px;">
+        <label style="font-size: 18px;">
+            <input type="checkbox" id="agreeCheckbox"> I have read and agree to the index.
+        </label>
+    </div>
+
+    <button onclick="goToGallery()" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+        Go To Gallery
+    </button>
+
+</body>
+</html>
